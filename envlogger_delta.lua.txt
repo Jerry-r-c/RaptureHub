@@ -172,7 +172,7 @@ local DEFAULTS = {
     wrapLibraries = true,            -- library function call tracing
     debugCapture = false,            -- emit why a wrapped call was not captured
     trustCaller = false,             -- capture even when checkcaller() says false
-    deep = false,                    -- hook the DataModel metatable (detectable)
+    deep = true,                    -- hook the DataModel metatable (detectable)
     stealth = true,                  -- keep engine function identities real
     matchThreadEnv = true,           -- getfenv(0) == getfenv(1), like the real client
 }
